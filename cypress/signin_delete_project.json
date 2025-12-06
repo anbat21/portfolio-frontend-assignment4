@@ -1,0 +1,163 @@
+{
+    "title": "Sign +DElete",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 847,
+            "height": 812,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "http://localhost:5173/projects",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/projects",
+                    "title": "Portfolio Frontend - Assignment 3"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Sign In"
+                ],
+                [
+                    "div > a:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/header/div/a[2]"
+                ],
+                [
+                    "pierce/div > a:nth-of-type(2)"
+                ],
+                [
+                    "text/Sign In"
+                ]
+            ],
+            "offsetY": 14,
+            "offsetX": 16.8203125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Email"
+                ],
+                [
+                    "#email"
+                ],
+                [
+                    "xpath///*[@id=\"email\"]"
+                ],
+                [
+                    "pierce/#email"
+                ]
+            ],
+            "offsetY": 8.5,
+            "offsetX": 422
+        },
+        {
+            "type": "change",
+            "value": "anbatquoclong@gmail.com",
+            "selectors": [
+                [
+                    "aria/Email"
+                ],
+                [
+                    "#email"
+                ],
+                [
+                    "xpath///*[@id=\"email\"]"
+                ],
+                [
+                    "pierce/#email"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "#password"
+                ],
+                [
+                    "xpath///*[@id=\"password\"]"
+                ],
+                [
+                    "pierce/#password"
+                ]
+            ],
+            "offsetY": 13.203125,
+            "offsetX": 59
+        },
+        {
+            "type": "change",
+            "value": "An21022004@",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "#password"
+                ],
+                [
+                    "xpath///*[@id=\"password\"]"
+                ],
+                [
+                    "pierce/#password"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Sign In[role=\"button\"]"
+                ],
+                [
+                    "button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/form/button"
+                ],
+                [
+                    "pierce/button"
+                ]
+            ],
+            "offsetY": 14.90625,
+            "offsetX": 43
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "tr:nth-of-type(2) button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/table/tbody/tr[2]/td[4]/div/button"
+                ],
+                [
+                    "pierce/tr:nth-of-type(2) button"
+                ]
+            ],
+            "offsetY": 17.203125,
+            "offsetX": 31.5625
+        }
+    ]
+}

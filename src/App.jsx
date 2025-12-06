@@ -8,47 +8,53 @@ import ServicesList from "./pages/services/ServicesList";
 import ServiceForm from "./pages/services/ServiceForm";
 import ContactsList from "./pages/contacts/ContactsList";
 import ContactForm from "./pages/contacts/ContactForm";
+import SignUp from "./pages/auth/SignUp";
+import SignIn from "./pages/auth/SignIn";
+import { useAuth } from "./context/AuthContext";
 
 function App() {
+  const { user, signOut } = useAuth();
+
   return (
     <div className="app-container">
-      <header>
-        <h1>Portfolio</h1>
-        <nav>
-          <NavLink
-            to="/users"
-            className={({ isActive }) => (isActive ? "active-link" : "")}
-          >
-            Users
-          </NavLink>
-          <NavLink
-            to="/projects"
-            className={({ isActive }) => (isActive ? "active-link" : "")}
-          >
-            Projects
-          </NavLink>
-          <NavLink
-            to="/services"
-            className={({ isActive }) => (isActive ? "active-link" : "")}
-          >
-            Services
-          </NavLink>
-          <NavLink
-            to="/contacts"
-            className={({ isActive }) => (isActive ? "active-link" : "")}
-          >
-            Contacts
-          </NavLink>
-        </nav>
-      </header>
+  <header>
+   <h1>Portfolio</h1>
+  <nav>
+    <NavLink to="/projects" className={({ isActive }) => (isActive ? "active-link" : "")}>
+      Projects
+    </NavLink>
+    <NavLink to="/services" className={({ isActive }) => (isActive ? "active-link" : "")}>
+      Services
+    </NavLink>
+    <NavLink to="/contacts" className={({ isActive }) => (isActive ? "active-link" : "")}>
+      Contacts
+    </NavLink>
+    <NavLink to="/users" className={({ isActive }) => (isActive ? "active-link" : "")}>
+      Users
+    </NavLink>
+  </nav>
+
+  
+  <div className="auth-status">
+  {user ? (
+    <button onClick={signOut}>Sign Out</button>
+  ) : (
+    <>
+      <NavLink to="/signup" className={({ isActive }) => (isActive ? "active-link" : "")}>
+        Sign Up
+      </NavLink>
+      <NavLink to="/signin" className={({ isActive }) => (isActive ? "active-link" : "")}>
+        Sign In
+      </NavLink>
+    </>
+  )}
+</div>
+
+</header>
 
       <main>
         <Routes>
-          <Route path="/" element={<UsersList />} />
-
-          <Route path="/users" element={<UsersList />} />
-          <Route path="/users/add" element={<UserForm />} />
-          <Route path="/users/edit/:id" element={<UserForm />} />
+          <Route path="/" element={<ProjectsList />} />
 
           <Route path="/projects" element={<ProjectsList />} />
           <Route path="/projects/add" element={<ProjectForm />} />
@@ -61,6 +67,13 @@ function App() {
           <Route path="/contacts" element={<ContactsList />} />
           <Route path="/contacts/add" element={<ContactForm />} />
           <Route path="/contacts/edit/:id" element={<ContactForm />} />
+
+          <Route path="/users" element={<UsersList />} />
+          <Route path="/users/add" element={<UserForm />} />
+          <Route path="/users/edit/:id" element={<UserForm />} />
+
+          <Route path="/signup" element={<SignUp />} />
+          <Route path="/signin" element={<SignIn />} />
         </Routes>
       </main>
     </div>

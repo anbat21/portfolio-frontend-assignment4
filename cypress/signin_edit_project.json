@@ -1,0 +1,234 @@
+{
+    "title": "Sign + Edit",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 847,
+            "height": 812,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "http://localhost:5173/projects",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/projects",
+                    "title": "Portfolio Frontend - Assignment 3"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#root > div"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div"
+                ],
+                [
+                    "pierce/#root > div"
+                ]
+            ],
+            "offsetY": 50,
+            "offsetX": 801
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Sign In"
+                ],
+                [
+                    "div > a:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/header/div/a[2]"
+                ],
+                [
+                    "pierce/div > a:nth-of-type(2)"
+                ],
+                [
+                    "text/Sign In"
+                ]
+            ],
+            "offsetY": 12,
+            "offsetX": 16.8203125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Email"
+                ],
+                [
+                    "#email"
+                ],
+                [
+                    "xpath///*[@id=\"email\"]"
+                ],
+                [
+                    "pierce/#email"
+                ]
+            ],
+            "offsetY": 27.5,
+            "offsetX": 387
+        },
+        {
+            "type": "change",
+            "value": "anbatquoclong@gmail.com",
+            "selectors": [
+                [
+                    "aria/Email"
+                ],
+                [
+                    "#email"
+                ],
+                [
+                    "xpath///*[@id=\"email\"]"
+                ],
+                [
+                    "pierce/#email"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "An21022004@",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "#password"
+                ],
+                [
+                    "xpath///*[@id=\"password\"]"
+                ],
+                [
+                    "pierce/#password"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Sign In[role=\"button\"]"
+                ],
+                [
+                    "button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/form/button"
+                ],
+                [
+                    "pierce/button"
+                ]
+            ],
+            "offsetY": 7.90625,
+            "offsetX": 36
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Edit"
+                ],
+                [
+                    "table a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/table/tbody/tr/td[4]/div/a"
+                ],
+                [
+                    "pierce/table a"
+                ],
+                [
+                    "text/Edit"
+                ]
+            ],
+            "offsetY": 12,
+            "offsetX": 6.2421875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Description"
+                ],
+                [
+                    "#description"
+                ],
+                [
+                    "xpath///*[@id=\"description\"]"
+                ],
+                [
+                    "pierce/#description"
+                ],
+                [
+                    "text/I love this word"
+                ]
+            ],
+            "offsetY": 19.90625,
+            "offsetX": 256
+        },
+        {
+            "type": "change",
+            "value": "I love this word =><= . You can see positive right now",
+            "selectors": [
+                [
+                    "aria/Description"
+                ],
+                [
+                    "#description"
+                ],
+                [
+                    "xpath///*[@id=\"description\"]"
+                ],
+                [
+                    "pierce/#description"
+                ],
+                [
+                    "text/I love this word"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Save"
+                ],
+                [
+                    "button.btn-primary"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/form/div[4]/button[1]"
+                ],
+                [
+                    "pierce/button.btn-primary"
+                ],
+                [
+                    "text/Save"
+                ]
+            ],
+            "offsetY": 9.609375,
+            "offsetX": 22
+        }
+    ]
+}

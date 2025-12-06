@@ -1,11 +1,13 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import projectsApi from "../../api/projectsApi";
+import { useAuth } from "../../context/AuthContext";
 
 function ProjectsList() {
   const [projects, setProjects] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const { user } = useAuth(); // kiểm tra đã đăng nhập hay chưa
 
   const loadData = async () => {
     try {
@@ -48,16 +50,19 @@ function ProjectsList() {
     <div>
       <div className="top-actions">
         <h2>Projects</h2>
-        <Link to="/projects/add">
-          <button className="btn-primary">+ Add Project</button>
-        </Link>
+        {user && (
+          <Link to="/projects/add">
+            <button className="btn-primary">+ Add Project</button>
+          </Link>
+        )}
       </div>
 
-      {error && <div className="error-message">{error}</div>}
       {loading ? (
-        <p className="loading">Loading...</p>
+        <p>Loading projects...</p>
+      ) : error ? (
+        <p className="error-text">{error}</p>
       ) : projects.length === 0 ? (
-        <p className="empty-state">No projects found.</p>
+        <p>No projects found.</p>
       ) : (
         <table>
           <thead>
@@ -76,15 +81,28 @@ function ProjectsList() {
                 <td>{p.description}</td>
                 <td>
                   <div className="table-actions">
-                    <Link to={`/projects/edit/${p._id}`} className="btn-link">
-                      Edit
-                    </Link>
-                    <button
-                      className="btn-danger"
-                      onClick={() => handleDelete(p._id)}
-                    >
-                      Delete
-                    </button>
+                    {user ? (
+                      <>
+                        <Link
+                          to={`/projects/edit/${p._id}`}
+                          className="btn-link"
+                        >
+                          Edit
+                        </Link>
+                        <button
+                          className="btn-danger"
+                          onClick={() => handleDelete(p._id)}
+                        >
+                          Delete
+                        </button>
+                      </>
+                    ) : (
+                      <span
+                        style={{ fontSize: "0.85rem", color: "#888888" }}
+                      >
+                        Sign in to manage
+                      </span>
+                    )}
                   </div>
                 </td>
               </tr>

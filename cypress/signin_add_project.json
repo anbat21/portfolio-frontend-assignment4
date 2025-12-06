@@ -1,0 +1,417 @@
+{
+    "title": "Sign +add",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 847,
+            "height": 812,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "http://localhost:5173/projects",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/projects",
+                    "title": "Portfolio Frontend - Assignment 3"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Sign In"
+                ],
+                [
+                    "div > a:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/header/div/a[2]"
+                ],
+                [
+                    "pierce/div > a:nth-of-type(2)"
+                ],
+                [
+                    "text/Sign In"
+                ]
+            ],
+            "offsetY": 6,
+            "offsetX": 8.8203125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "main > div div:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/form/div[1]"
+                ],
+                [
+                    "pierce/main > div div:nth-of-type(1)"
+                ]
+            ],
+            "offsetY": 16.5,
+            "offsetX": 329
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Email"
+                ],
+                [
+                    "#email"
+                ],
+                [
+                    "xpath///*[@id=\"email\"]"
+                ],
+                [
+                    "pierce/#email"
+                ]
+            ],
+            "offsetY": 13.5,
+            "offsetX": 295
+        },
+        {
+            "type": "change",
+            "value": "anbatquoclong@gmail.com",
+            "selectors": [
+                [
+                    "aria/Email"
+                ],
+                [
+                    "#email"
+                ],
+                [
+                    "xpath///*[@id=\"email\"]"
+                ],
+                [
+                    "pierce/#email"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "#password"
+                ],
+                [
+                    "xpath///*[@id=\"password\"]"
+                ],
+                [
+                    "pierce/#password"
+                ]
+            ],
+            "offsetY": 14.203125,
+            "offsetX": 57
+        },
+        {
+            "type": "change",
+            "value": "An21022004@",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "#password"
+                ],
+                [
+                    "xpath///*[@id=\"password\"]"
+                ],
+                [
+                    "pierce/#password"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Sign In[role=\"button\"]"
+                ],
+                [
+                    "button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/form/button"
+                ],
+                [
+                    "pierce/button"
+                ]
+            ],
+            "offsetY": 7.90625,
+            "offsetX": 41
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/+ Add Project[role=\"button\"]"
+                ],
+                [
+                    "main > div > div button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/div/a/button"
+                ],
+                [
+                    "pierce/main > div > div button"
+                ],
+                [
+                    "text/+ Add Project"
+                ]
+            ],
+            "offsetY": 7.1484375,
+            "offsetX": 42.28125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Title"
+                ],
+                [
+                    "#title"
+                ],
+                [
+                    "xpath///*[@id=\"title\"]"
+                ],
+                [
+                    "pierce/#title"
+                ]
+            ],
+            "offsetY": 14,
+            "offsetX": 358
+        },
+        {
+            "type": "change",
+            "value": "Hello",
+            "selectors": [
+                [
+                    "aria/Title"
+                ],
+                [
+                    "#title"
+                ],
+                [
+                    "xpath///*[@id=\"title\"]"
+                ],
+                [
+                    "pierce/#title"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Description"
+                ],
+                [
+                    "#description"
+                ],
+                [
+                    "xpath///*[@id=\"description\"]"
+                ],
+                [
+                    "pierce/#description"
+                ]
+            ],
+            "offsetY": 54.90625,
+            "offsetX": 158
+        },
+        {
+            "type": "change",
+            "value": "Hello ",
+            "selectors": [
+                [
+                    "aria/Description"
+                ],
+                [
+                    "#description"
+                ],
+                [
+                    "xpath///*[@id=\"description\"]"
+                ],
+                [
+                    "pierce/#description"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyDown",
+            "target": "main",
+            "key": "CapsLock"
+        },
+        {
+            "type": "keyUp",
+            "key": "CapsLock",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "Hello the word ",
+            "selectors": [
+                [
+                    "aria/Description"
+                ],
+                [
+                    "#description"
+                ],
+                [
+                    "xpath///*[@id=\"description\"]"
+                ],
+                [
+                    "pierce/#description"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Save"
+                ],
+                [
+                    "button.btn-primary"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/form/div[4]/button[1]"
+                ],
+                [
+                    "pierce/button.btn-primary"
+                ],
+                [
+                    "text/Save"
+                ]
+            ],
+            "offsetY": 13.609375,
+            "offsetX": 29
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Completion Date"
+                ],
+                [
+                    "#completion"
+                ],
+                [
+                    "xpath///*[@id=\"completion\"]"
+                ],
+                [
+                    "pierce/#completion"
+                ]
+            ],
+            "offsetY": 21.703125,
+            "offsetX": 727
+        },
+        {
+            "type": "change",
+            "value": "2025-12-25",
+            "selectors": [
+                [
+                    "aria/Completion Date"
+                ],
+                [
+                    "#completion"
+                ],
+                [
+                    "xpath///*[@id=\"completion\"]"
+                ],
+                [
+                    "pierce/#completion"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Completion Date"
+                ],
+                [
+                    "#completion"
+                ],
+                [
+                    "xpath///*[@id=\"completion\"]"
+                ],
+                [
+                    "pierce/#completion"
+                ]
+            ],
+            "offsetY": 10.703125,
+            "offsetX": 730
+        },
+        {
+            "type": "change",
+            "value": "2025-12-06",
+            "selectors": [
+                [
+                    "aria/Completion Date"
+                ],
+                [
+                    "#completion"
+                ],
+                [
+                    "xpath///*[@id=\"completion\"]"
+                ],
+                [
+                    "pierce/#completion"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Save"
+                ],
+                [
+                    "button.btn-primary"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/form/div[4]/button[1]"
+                ],
+                [
+                    "pierce/button.btn-primary"
+                ],
+                [
+                    "text/Save"
+                ]
+            ],
+            "offsetY": 21.609375,
+            "offsetX": 40
+        }
+    ]
+}
